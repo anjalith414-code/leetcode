@@ -5,12 +5,11 @@ using namespace std;
 int main(){
     //vector mai 7 elements store kiye hai
     vector<int>nums= {2,2,2,1,3,3,3};
-    int k;
     //final answer ko store karne k liye result varisble mai 0 store kiya
     int result=0;
     //for loop har bit positition 0 s 31 tk check karne k lie
     for(int k=0;k<=31;k++){
-        //temp varisble ko 1 left shift k times kia taaki us bit position ko check kia jaa sake
+        //temp variable ko 1 left shift k times kia taaki us bit position ko check kia jaa sake
         int temp=(1<<k);
         // current bit position mai kitne 1s hai usko count karne k liye countones mai 0 store kia
         int countones=0;

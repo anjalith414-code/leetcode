@@ -1,5 +1,5 @@
 // problem:136 Given a non-empty array of integers nums, every element appears twice except for one.Find that single one.
-#include<iostream>
+ #include<iostream>
 #include<vector>// vector libray
 using namespace std;
 int main()
